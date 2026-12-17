@@ -10,3 +10,10 @@ feature as the package grows.
 
 installation
 ```
+
+```{toctree}
+:maxdepth: 1
+:caption: Design
+
+brainstorm
+```

@@ -1,4 +1,4 @@
-# Base ruff configuration shared by the django-mvp and FairDM packages.
+# Base ruff configuration shared by every repository that adopts this standard.
 #
 # Copy to the repo root as `ruff-base.toml`, then reference it from the
 # package's own pyproject.toml:
@@ -15,13 +15,21 @@
 # `ruff-base.toml` is not a discovered name, so pyproject stays authoritative
 # and pulls this file in explicitly.
 #
-# `extend` only accepts a local filesystem path: Ruff has no mechanism for
-# extending a config file that lives in another repository. So this file is a
-# copy of the django-mvp base configuration, and is re-copied whenever that file
-# changes. What a package's own pyproject.toml states is only its remainder:
-# extend-ignore for additional ignored rules, extend-exclude for additional
-# excluded paths, [tool.ruff.lint.extend-per-file-ignores] for test and example
-# carve-outs, and any [tool.ruff.format] keys that differ from the ones below.
+# A copy is only worth having if something compares it. Each repo's copy is
+# checked against this file on main (ADR 0010), which catches the
+# four ways it goes wrong: missing, stale, under an old name, or present but
+# not extended from pyproject.
+#
+# `extend` only accepts a local filesystem path — Ruff has no mechanism for
+# extending a config file that lives in another repository — so this file is
+# copied in and re-copied whenever this file changes here, the same discipline
+# already used for templates/pre-commit-config.yaml. What changes is what a
+# downstream pyproject.toml has to state itself: once extending, a package's
+# own [tool.ruff] holds only its remainder — extend-ignore for additional
+# ignored rules, extend-exclude for additional excluded paths,
+# [tool.ruff.lint.extend-per-file-ignores] for test/example carve-outs, and any
+# [tool.ruff.format] keys that differ from the ones set below — instead of
+# restating the whole shared rule set.
 #
 # `line-length` and `target-version` are deliberately absent here. Line length
 # defaults to 88, matching Black — what Django, pytest and httpx all ship,

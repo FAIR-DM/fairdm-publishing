@@ -8,7 +8,7 @@ is reserved for members of an agency and for the services those members run.
 ## Features
 
 The package is at the scaffold stage and has no features yet. The
-[design notes](brainstorm.md) describe what it is meant to cover:
+[design notes](developer/brainstorm.md) describe what it is meant to cover:
 
 - Writing a record's metadata in the format a registration service accepts.
 - Letting a portal's developer choose the registration service and customise what happens after
@@ -48,7 +48,7 @@ the package in a portal. [Set up a development environment](contributing/set-up.
 
 - [Developer guide](developer/index.md): install the add-on in a portal.
 - [Reference](reference/index.md): what the package makes public.
-- [Design notes](brainstorm.md): what the package is for, what exists already, and the open
+- [Design notes](developer/brainstorm.md): what the package is for, what exists already, and the open
   questions.
 
 ## About the project
@@ -70,7 +70,6 @@ MIT. See [LICENSE](https://github.com/FAIR-DM/fairdm-publishing/blob/main/LICENS
 Home <self>
 developer/index
 reference/index
-Design notes <brainstorm>
 contributing/index
 Changelog <https://github.com/FAIR-DM/fairdm-publishing/blob/main/CHANGELOG.md>
 ```
