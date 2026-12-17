@@ -6,7 +6,7 @@ A FairDM add-on that takes a research data portal's datasets and samples to form
 writing their metadata in the formats registration services accept (DataCite and IGSN, several
 schema versions), a guided workflow on the record's page, and tracking the DOI or IGSN a service
 issues. The vocabulary is pinned in `CONTEXT.md`, the rules are in `CONSTITUTION.md`, and the
-open questions are in `docs/brainstorm.md`.
+open questions are in `docs/developer/brainstorm.md`.
 
 ## Stack & commands
 

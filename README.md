@@ -31,7 +31,7 @@ track of the identifier the service issues.
 
 Several projects already cover parts of this, such as writing DataCite XML or talking to
 DataCite's API. None provides a publication workflow for FairDM or for Django in general. The
-[design notes](docs/brainstorm.md) list what exists, how this package relates to it, and the
+[design notes](https://github.com/FAIR-DM/fairdm-publishing/blob/main/docs/developer/brainstorm.md) list what exists, how this package relates to it, and the
 questions still open.
 
 ## Scope & philosophy
