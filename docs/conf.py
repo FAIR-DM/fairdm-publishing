@@ -11,3 +11,6 @@ from fairdm_docs.conf import *  # noqa: F403
 # The package ships no static files of its own, and the logo and icon come from
 # fairdm-docs.
 html_static_path: list[str] = []
+
+# docs/agents/ configures tooling for automated contributors and is not part of the site.
+exclude_patterns.append("agents")  # noqa: F405
