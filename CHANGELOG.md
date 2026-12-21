@@ -5,5 +5,3 @@ All notable changes to this project are recorded here. The format follows
 [semantic versioning](https://semver.org/).
 
 ## [Unreleased]
-
-Initial package scaffold.
